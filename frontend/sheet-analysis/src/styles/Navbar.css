@@ -1,0 +1,134 @@
+/* 
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-brand {
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.nav-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-weight: bold;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.btn-logout,
+.btn-theme {
+  font-size: 1rem;
+}
+
+
+body.light-mode .navbar {
+  background-color: #1f78d1;
+  color: white;
+}
+
+body.light-mode .nav-brand,
+body.light-mode .nav-link,
+body.light-mode .btn-logout,
+body.light-mode .btn-theme {
+  color: white;
+}
+
+body.light-mode .nav-link:hover,
+body.light-mode .btn-logout:hover {
+  color: #cce0ff;
+}
+
+
+body.dark-mode .navbar {
+  background-color: #000000 !important;
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .nav-brand,
+body.dark-mode .nav-link,
+body.dark-mode .btn-logout,
+body.dark-mode .btn-theme {
+  color: #e0e0e0;
+}
+
+body.dark-mode .nav-link:hover,
+body.dark-mode .btn-logout:hover {
+  color: white;
+}
+
+ */
+
+ .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 32px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+body.dark-mode .navbar {
+  background: rgba(17, 24, 39, 0.88);
+}
+
+.nav-brand {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: var(--accent);
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  padding: 7px 13px;
+  border-radius: 8px;
+  background: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.btn-theme {
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.btn-logout {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+.btn-logout:hover {
+  background: #ef4444;
+  color: #ffffff;
+}
